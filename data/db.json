@@ -1,0 +1,40 @@
+{
+  "products": [
+    {
+      "id": 1001,
+      "name": "Basic to Advanced in React",
+      "price": 29,
+      "in_stock": true
+    },
+    {
+      "id": 1002,
+      "name": "Mastering JavaScript",
+      "price": 25,
+      "in_stock": true
+    },
+    {
+      "id": 1003,
+      "name": "Node.js & Express Bootcamp",
+      "price": 35,
+      "in_stock": false
+    },
+    {
+      "id": 1004,
+      "name": "Full Stack MERN Development",
+      "price": 49,
+      "in_stock": true
+    },
+    {
+      "id": 1005,
+      "name": "Data Structures & Algorithms",
+      "price": 39,
+      "in_stock": true
+    },
+    {
+      "id": 1006,
+      "name": "HTML & CSS Crash Course",
+      "price": 15,
+      "in_stock": false
+    }
+  ]
+}
